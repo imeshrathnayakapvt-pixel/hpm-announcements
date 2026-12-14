@@ -1,9 +1,9 @@
 
 {
-  "id": "ANN002",
+  "id": "ANN001",
   "enabled": true,
-  "title": "HPM Update Alert 🚀",
-  "message": "A major HPM update is coming soon. Get ready for new features and a better experience!",
+  "title": "New Update Coming Soon! 🚀",
+  "message": "HPM Version 1.1.0 is coming soon with exciting new features and improvements. Stay tuned!",
   "version": "1.1.0",
   "type": "update"
 }
