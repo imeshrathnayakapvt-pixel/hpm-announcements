@@ -1,9 +1,9 @@
 
 {
-  "id": "ANN004",
-  "enabled": false,
-  "title": "",
-  "message": "",
+  "id": "ANN005",
+  "enabled": true,
+  "title": "Scheduled Maintenance 🛠️",
+  "message": "HPM will undergo scheduled maintenance starting today, December 14, at 5:20 PM (SLT). We apologize for any inconvenience and appreciate your patience.",
   "version": "1.0.0",
-  "type": "update"
+  "type": "maintenance"
 }
