@@ -1,8 +1,9 @@
 
+
 {
-  "maintenance": false,
+  "maintenance": true,
   "title": "Under Maintenance",
-  "message": "We're working to improve your HPM experience. Please check back shortly.",
-  "startTime": "5:20 PM",
+  "message": "HPM is temporarily unavailable while we improve your experience.",
+  "startTime": "5:30 PM",
   "estimatedEnd": "Coming Soon"
 }
